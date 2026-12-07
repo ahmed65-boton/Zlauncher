@@ -1,0 +1,6 @@
+build-native/
+vcpkg_installed/
+*.exe
+*.dll
+*.jar
+goose/

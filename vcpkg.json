@@ -1,0 +1,12 @@
+{
+  "name": "zlauncher",
+  "version-string": "1.0.0",
+  "builtin-baseline": "3af1d1e60af2b2abf55760538cd607829029b07a",
+  "dependencies": [
+    "cjson",
+    {
+      "name": "libzip",
+      "default-features": false
+    }
+  ]
+}
